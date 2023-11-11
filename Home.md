@@ -1,5 +1,5 @@
-Welcome to the GOFO-tests wiki!
+# Welcome to the GOFO-tests wiki!
 
 <p align="center">
-  <img alt="Logo" align="center" src ="https://github.com/hugolinhareso/ticket-machine/blob/master/resources/images/ticket-machine.png" width="260" height="290"></img>
+  <img alt="Logo" align="center" src ="https://github.com/hugolinhareso/GOFO-tests/blob/master/resources/football-player.png" width="270" height="290"></img>
 </p>
