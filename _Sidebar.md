@@ -26,6 +26,10 @@
 
 ***
 
+* 💾 [**Diagrama de Classes**](https://github.com/hugolinhareso/GOFO-tests/wiki/Diagrama-de-Classe)
+
+***
+
 * 🎰 [**Máquina de Estados**](https://github.com/hugolinhareso/GOFO-tests/wiki/M%C3%A1quina-de-Estado)
 
 ***
