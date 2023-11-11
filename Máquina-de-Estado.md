@@ -1,1 +1,1 @@
-### Máquina de Estado
+![](https://github.com/hugolinhareso/GOFO-tests/blob/master/GOFO%20State%20Machine/GOFO%20State%20Chart.png)
