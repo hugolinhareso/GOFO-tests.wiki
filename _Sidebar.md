@@ -17,6 +17,16 @@
 
 * 👨🏻‍💼 [**Modelo de Domínio**](https://github.com/hugolinhareso/GOFO-tests/wiki/Modelo-de-Dom%C3%ADnio)
 
+***
+
+* 👨🏻‍💼 [**Diagrama de Sequência | Add Playground**](https://github.com/hugolinhareso/GOFO-tests/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-Add-Playground)
+* 👨🏻‍💼 [**Diagrama de Sequência | Booking**](https://github.com/hugolinhareso/GOFO-tests/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-Booking)
+* 👨🏻‍💼 [**Diagrama de Sequência | Create Team**](https://github.com/hugolinhareso/GOFO-tests/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-Create-Team)
+* 👨🏻‍💼 [**Diagrama de Sequência | Register**](https://github.com/hugolinhareso/GOFO-tests/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-Register)
+
+***
+
+* 🎰 [**Máquina de Estados**](https://github.com/hugolinhareso/GOFO-tests/wiki/M%C3%A1quina-de-Estado)
 
 ***
 
