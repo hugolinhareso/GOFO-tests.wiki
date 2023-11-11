@@ -24,3 +24,5 @@
 
 * 📘 [**Tabelas de Cenários**](https://github.com/hugolinhareso/ticket-machine/wiki/Engenharia-de-Requisitos)
 * 📚 [**Tabelas de Decisâo**](https://github.com/hugolinhareso/ticket-machine/wiki/Cat%C3%A1logo-de-Atores)
+
+***
