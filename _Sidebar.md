@@ -3,7 +3,7 @@
 ***
 
 * 🏠 [**Home**](https://github.com/hugolinhareso/ticket-machine/wiki#welcome-to-the-ticket-machine-wiki)
-* 💪 [**Team**](https://github.com/hugolinhareso/ticket-machine/wiki/Team)
+* 💪 [**Team**](https://github.com/hugolinhareso/GOFO-tests/wiki/Team)
 
 ***
 
