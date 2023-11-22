@@ -12,7 +12,14 @@
 
 ***
 
-* 🏷️ [**Especificação | CSU001**](https://github.com/hugolinhareso/GOFO-tests/wiki/Especifica%C3%A7%C3%A3o)
+* 🏷️ [**Especificação | CSU001**](https://github.com/hugolinhareso/GOFO-tests/wiki/Especifica%C3%A7%C3%A3o-CSU001-%7C-Cadastro-de-Usu%C3%A1rios)
+* 🏷️ [**Especificação | CSU002**](https://github.com/hugolinhareso/GOFO-tests/wiki/Especifica%C3%A7%C3%A3o-CSU002-%7C-Cadastro-de-Playground)
+* 🏷️ [**Especificação | CSU003**](https://github.com/hugolinhareso/GOFO-tests/wiki/Especifica%C3%A7%C3%A3o-CSU003-%7C-Cancelamento-de-Reserva)
+* 🏷️ [**Especificação | CSU004**](https://github.com/hugolinhareso/GOFO-tests/wiki/Especifica%C3%A7%C3%A3o-CSU004-%7C-Reserva)
+* 🏷️ [**Especificação | CSU005**](https://github.com/hugolinhareso/GOFO-tests/wiki/Especifica%C3%A7%C3%A3o-CSU005-%7C-Ewallet)
+* 🏷️ [**Especificação | CSU006**](https://github.com/hugolinhareso/GOFO-tests/wiki/Especifica%C3%A7%C3%A3o-CSU006-%7C-Busca-por-Playground)
+* 🏷️ [**Especificação | CSU007**](https://github.com/hugolinhareso/GOFO-tests/wiki/Especifica%C3%A7%C3%A3o-CSU007-%7C-Relat%C3%B3rio)
+* 🏷️ [**Especificação | CSU008**](https://github.com/hugolinhareso/GOFO-tests/wiki/Especifica%C3%A7%C3%A3o-CSU008-%7C-Criar-Equipe)
 
 ***
 
