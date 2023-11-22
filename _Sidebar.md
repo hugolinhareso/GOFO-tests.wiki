@@ -50,6 +50,10 @@
 
 ***
 
+* 🔮 [**Protótipos**](https://github.com/hugolinhareso/GOFO-tests/wiki/Prot%C3%B3tipos-do-Sistema)
+
+***
+
 * 📘 [**Tabelas de Cenários**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tabelas-de-Cen%C3%A1rios)
 * 📚 [**Tabelas de Decisâo**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tabelas-de-Decis%C3%A3o)
 
