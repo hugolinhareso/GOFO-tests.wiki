@@ -1,0 +1,1 @@
+![system_navigation](https://github.com/hugolinhareso/GOFO-tests/assets/69048604/ffd7f9bd-eddb-4d14-89db-7ab8b05953d9)
