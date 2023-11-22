@@ -44,6 +44,10 @@
 
 ***
 
+* 🗺️ [**Mapa de Navegação**](https://github.com/hugolinhareso/GOFO-tests/wiki/Mapa-de-Navega%C3%A7%C3%A3o-do-Sistema)
+
+***
+
 * 📘 [**Tabelas de Cenários**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tabelas-de-Cen%C3%A1rios)
 * 📚 [**Tabelas de Decisâo**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tabelas-de-Decis%C3%A3o)
 
