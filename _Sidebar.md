@@ -34,6 +34,8 @@
 
 ***
 
+* 🔎 [**Descrição das Classes**](https://github.com/hugolinhareso/GOFO-tests/wiki/Descri%C3%A7%C3%A3o-das-Classes)
+* 🔗 [**Sequência de Uso das Classes**]()
 * 💾 [**Diagrama de Classes**](https://github.com/hugolinhareso/GOFO-tests/wiki/Diagrama-de-Classe)
 
 ***
