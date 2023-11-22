@@ -5,6 +5,7 @@
 * 🏠 [**Home**](https://github.com/hugolinhareso/GOFO-tests/wiki)
 * 💪 [**Team**](https://github.com/hugolinhareso/GOFO-tests/wiki/Team)
 * 🧾 [**Definições do Projeto**](https://github.com/hugolinhareso/GOFO-tests/wiki/Defini%C3%A7%C3%B5es-do-Projeto)
+* 🛠 [**Requisitos do Projeto**](https://github.com/hugolinhareso/GOFO-tests/wiki/Requisitos-do-Projeto)
 
 ***
 
