@@ -8,6 +8,7 @@
 ***
 
 * 📝 [**Casos de Uso**](https://github.com/hugolinhareso/GOFO-tests/wiki/Casos-de-Uso)
+* 📚 [**Dicionário de Dados**](https://github.com/hugolinhareso/GOFO-tests/wiki/Dicion%C3%A1rio-de-Dados)
 
 ***
 
