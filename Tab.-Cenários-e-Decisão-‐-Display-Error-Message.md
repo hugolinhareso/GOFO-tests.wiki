@@ -1,5 +1,3 @@
-# Caso de uso: Display Error Message
-
 ## Tabela de Cenários
 
 | ID do Cenário | Descrição                                          | Mensagem de Erro Esperada                                      |
