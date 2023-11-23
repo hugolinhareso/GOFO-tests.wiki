@@ -54,7 +54,7 @@
 
 ***
 
-**📘 Tabelas de Cenários e Decisão**
+**📘 Tabelas de Cenários e Decisão 📘**
 * 📘 [**Display Error Message**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cenários-e-Decisão-‐-Display-Error-Message)
 * 📘 [**Make Payment**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cenários-e-Decisão-‐-Make-Payment)
 * 📘 [**Booking**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cenários-e-Decisão-‐-Booking)
@@ -80,7 +80,7 @@
 
 ***
 
-**📊 Descrição das classes de teste**
+**📊 Descrição das classes de teste 📊**
 * 📊 [**AdministratorTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Descri%C3%A7%C3%A3o-de-classe-%7C-AdministratorTest.java)
 * 📊 [**PlayGroundScheduleTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Descri%C3%A7%C3%A3o-de-classe-%7C-PlayGroundScheduleTest.java)
 * 📊 [**PlayerTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Descri%C3%A7%C3%A3o-de-classe-%7C-PlayerTest.java)
