@@ -80,3 +80,13 @@
 
 ***
 
+** 📊 Descrição das classes de teste**
+* 📊 [**AdministratorTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cenários-e-Decisão-‐-Display-Error-Message)
+* 📊 [**PlayGroundScheduleTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cenários-e-Decisão-‐-Make-Payment)
+* 📊 [**PlayerTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cenários-e-Decisão-‐-Booking)
+* 📊 [**PlayGroundOwnerTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cenários-e-Decisão-‐-Reporting)
+* 📊 [**PlayGroundTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cenários-e-Decisão-‐-Create-Team)
+* 📊 [**eWalletTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cenários-e-Decisão-‐-Create-Team)
+* 📊 [**userProfileTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cenários-e-Decisão-‐-Create-Team)
+
+***
