@@ -54,29 +54,51 @@
 
 ***
 
-* 📘 [**Tab. de Cenário e Decisão ‐ Cancel Booking**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab-de-Cen%C3%A1rio--e-Decis%C3%A3o-%E2%80%90-Cancel-Booking)
+**📘 Tabelas de Cenários e Decisão**
 
-* 📘 [**Tab. de Cenário e Decisão ‐ Check Balance**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab-de-Cen%C3%A1rio--e-Decis%C3%A3o-%E2%80%90-Check-Balance)
+* 📘 [**Display Error Message**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-Cenários-e-Decisão-‐-Display-Error-Message)
 
-* 📘 [**Tab. de Cenário e Decisão ‐ Deposit**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab-de-Cen%C3%A1rio--e-Decis%C3%A3o-%E2%80%90-Deposit)
+* 📘 [**Make Payment**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-Cenários-e-Decisão-‐-Make-Payment)
 
-* 📘 [**Tab. de Cenário e Decisão ‐ Make Payment**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab-de-Cen%C3%A1rio--e-Decis%C3%A3o-%E2%80%90-Make-Payment)
+* 📘 [**Booking**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-Cenários-e-Decisão-‐-Booking)
 
-* 📘 [**Tab. de Cenário e Decisão ‐ Registration**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab-de-Cen%C3%A1rio--e-Decis%C3%A3o-%E2%80%90-Registration)
+* 📘 [**Reporting**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-Cenários-e-Decisão-‐-Reporting)
 
-* 📘 [**Tab. de Cenário e Decisão ‐ Setting Available Hours**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab-de-Cen%C3%A1rio--e-Decis%C3%A3o-%E2%80%90-Setting-Available-Hours)
+* 📘 [**Create Team**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-Cenários-e-Decisão-‐-Create-Team)
 
-* 📘 [**Tab. de Cenário e Decisão ‐ Withdraw**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab-de-Cen%C3%A1rio--e-Decis%C3%A3o-%E2%80%90-Withdraw)
+* 📘 [**Send Invitation**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-Cenários-e-Decisão-‐-Send-Invitation)
 
-* 📘 [**Tab. de Cenário e Decisão ‐ Booking**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cen%C3%A1rio--e-Decis%C3%A3o-%E2%80%90-Booking)
+* 📘 [**Cancel Booking**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-Cenários-e-Decisão-‐-Cancel-Booking)
 
-* 📘 [**Tab. de Cenário e Decisão ‐ Create Team**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cen%C3%A1rio--e-Decis%C3%A3o-%E2%80%90-Create-Team)
+* 📘 [**Registration**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-Cenários-e-Decisão-‐-Registration)
 
-* 📘 [**Tab. de Cenário e Decisão ‐ Reporting**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cen%C3%A1rio--e-Decis%C3%A3o-%E2%80%90-Reporting)
+* 📘 [**Setting Available Hours**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-Cenários-e-Decisão-‐-Setting-Available-Hours)
 
-* 📘 [**Tab. de Cenário e Decisão ‐ Send Invitation**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cen%C3%A1rio--e-Decis%C3%A3o-%E2%80%90-Send-Invitation)
+* 📘 [**Deposit**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-Cenários-e-Decisão-‐-Deposit)
 
-* 📘 [**Tab. de Cenários e Decisão ‐ Display Error Message**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cen%C3%A1rios-e-Decis%C3%A3o-%E2%80%90-Display-Error-Message)
+* 📘 [**Withdraw**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-Cenários-e-Decisão-‐-Withdraw)
+
+* 📘 [**Check Balance**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-Cenários-e-Decisão-‐-Check-Balance)
+
+* 📘 [**Search For Playgrounds**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-Cenários-e-Decisão-‐-Search-For-Playgrounds)
+
+* 📘 [**Calculating the Total Price**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-Cenários-e-Decisão-‐-Calculating-the-Total-Price)
+
+* 📘 [**Checking Available Grounds**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-Cenários-e-Decisão-‐-Checking-Available-Grounds)
+
+* 📘 [**Checking Time Slots**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-Cenários-e-Decisão-‐-Checking-Time-Slots)
+
+* 📘 [**Paying the Amount**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-Cenários-e-Decisão-‐-Paying-the-Amount)
+
+* 📘 [**Data Approval**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-Cenários-e-Decisão-‐-Data-Approval)
+
+* 📘 [**Emails**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-Cenários-e-Decisão-‐-Emails)
+
+* 📘 [**Suspending Playground**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-Cenários-e-Decisão-‐-Suspending-Playground)
+
+* 📘 [**Delete Playground**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-Cenários-e-Decisão-‐-Delete-Playground)
+
+* 📘 [**Re‐activate Playground**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-Cenários-e-Decisão-‐-Re‐activate-Playground)
 
 ***
 
