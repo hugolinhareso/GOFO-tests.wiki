@@ -54,7 +54,29 @@
 
 ***
 
-* 📘 [**Tabelas de Cenários**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tabelas-de-Cen%C3%A1rios)
-* 📚 [**Tabelas de Decisâo**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tabelas-de-Decis%C3%A3o)
+* 📘 [**Tab. de Cenário e Decisão ‐ Cancel Booking**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab-de-Cen%C3%A1rio--e-Decis%C3%A3o-%E2%80%90-Cancel-Booking)
+
+* 📘 [**Tab. de Cenário e Decisão ‐ Check Balance**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab-de-Cen%C3%A1rio--e-Decis%C3%A3o-%E2%80%90-Check-Balance)
+
+* 📘 [**Tab. de Cenário e Decisão ‐ Deposit**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab-de-Cen%C3%A1rio--e-Decis%C3%A3o-%E2%80%90-Deposit)
+
+* 📘 [**Tab. de Cenário e Decisão ‐ Make Payment**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab-de-Cen%C3%A1rio--e-Decis%C3%A3o-%E2%80%90-Make-Payment)
+
+* 📘 [**Tab. de Cenário e Decisão ‐ Registration**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab-de-Cen%C3%A1rio--e-Decis%C3%A3o-%E2%80%90-Registration)
+
+* 📘 [**Tab. de Cenário e Decisão ‐ Setting Available Hours**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab-de-Cen%C3%A1rio--e-Decis%C3%A3o-%E2%80%90-Setting-Available-Hours)
+
+* 📘 [**Tab. de Cenário e Decisão ‐ Withdraw**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab-de-Cen%C3%A1rio--e-Decis%C3%A3o-%E2%80%90-Withdraw)
+
+* 📘 [**Tab. de Cenário e Decisão ‐ Booking**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cen%C3%A1rio--e-Decis%C3%A3o-%E2%80%90-Booking)
+
+* 📘 [**Tab. de Cenário e Decisão ‐ Create Team**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cen%C3%A1rio--e-Decis%C3%A3o-%E2%80%90-Create-Team)
+
+* 📘 [**Tab. de Cenário e Decisão ‐ Reporting**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cen%C3%A1rio--e-Decis%C3%A3o-%E2%80%90-Reporting)
+
+* 📘 [**Tab. de Cenário e Decisão ‐ Send Invitation**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cen%C3%A1rio--e-Decis%C3%A3o-%E2%80%90-Send-Invitation)
+
+* 📘 [**Tab. de Cenários e Decisão ‐ Display Error Message**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cen%C3%A1rios-e-Decis%C3%A3o-%E2%80%90-Display-Error-Message)
 
 ***
+
