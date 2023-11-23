@@ -81,12 +81,12 @@
 ***
 
 **📊 Descrição das classes de teste**
-* 📊 [**AdministratorTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cenários-e-Decisão-‐-Display-Error-Message)
-* 📊 [**PlayGroundScheduleTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cenários-e-Decisão-‐-Make-Payment)
-* 📊 [**PlayerTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cenários-e-Decisão-‐-Booking)
-* 📊 [**PlayGroundOwnerTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cenários-e-Decisão-‐-Reporting)
-* 📊 [**PlayGroundTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cenários-e-Decisão-‐-Create-Team)
-* 📊 [**eWalletTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cenários-e-Decisão-‐-Create-Team)
-* 📊 [**userProfileTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Tab.-de-Cenários-e-Decisão-‐-Create-Team)
+* 📊 [**AdministratorTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Descri%C3%A7%C3%A3o-de-classe-%7C-AdministratorTest.java)
+* 📊 [**PlayGroundScheduleTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Descri%C3%A7%C3%A3o-de-classe-%7C-PlayGroundScheduleTest.java)
+* 📊 [**PlayerTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Descri%C3%A7%C3%A3o-de-classe-%7C-PlayerTest.java)
+* 📊 [**PlayGroundOwnerTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Descri%C3%A7%C3%A3o-de-classe-%7C-PlayGroundOwnerTest.java)
+* 📊 [**PlayGroundTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Descri%C3%A7%C3%A3o-de-classe-%7C-PlaygroundTest.java)
+* 📊 [**eWalletTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Descri%C3%A7%C3%A3o-de-classe-%7C-eWalletTest.java)
+* 📊 [**userProfileTest.java**](https://github.com/hugolinhareso/GOFO-tests/wiki/Descri%C3%A7%C3%A3o-de-classe-%7C-userProfileTest.java)
 
 ***
